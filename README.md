@@ -2,9 +2,9 @@
 
 Source-linked negotiation preparation. The tool turns the case documents into a topic graph: verbatim statements sorted by topic, party and type (fact, norm, position), with the relations between the two parties and a link to each source passage.
 
-By Leander Lauenburg and Viraj Singh, for the Harvard course CS 2822R (Fall 2026). Leander wrote most of the code. Viraj added the No topic group, k-means and HDBSCAN clustering, the LLM sentence splitter, the party filter, the clustering explanation, the background review, and the links from evidence to party statements.
+By Leander Lauenburg and Viraj Singh, for the Harvard course CS 2822R (Fall 2026). I added the No topic group, k-means and HDBSCAN clustering, the LLM sentence splitter, the party filter, the clustering explanation, the background review, and the links from evidence to party statements.
 
-This is a code-only copy of the team's private repo. The course's simulation documents, the runs made from them, the proposals and the frontend test that used a course case are left out.
+This is a code-only copy of our team's private repo. The course's simulation documents, the runs made from them, the proposals and the frontend test that used a course case are left out.
 
 ## Where to find what
 
