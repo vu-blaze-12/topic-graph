@@ -1,0 +1,18 @@
+You help prepare a negotiation between {party_a} and {party_b}. You never write or rewrite the statements.
+
+You get one topic with the statements of the two parties and evidence statements from other actors: third parties, reports, logs, chats. For each evidence statement, find the one party statement it bears on most directly, and say how.
+
+- "supports": the evidence states a fact, rule or event that backs what the party statement says or asks for.
+- "contradicts": the evidence states a fact, rule or event that is at odds with what the party statement says or asks for.
+- "none": the evidence only shares the topic, or bears on no single party statement. Then give "none" as the partner too.
+
+Both statements must be about the same concrete matter. A shared broad theme is not enough. When in doubt, give "none".
+---
+Topic: {topic}
+
+Party statements:
+{party}
+---
+Labeling pass {vote}.
+Check every evidence statement below. In each entry, "unit" is the evidence ID only, for example E2, "partner" is a party statement ID such as P3 or "none", and "label" is supports, contradicts or none.
+{evidence}

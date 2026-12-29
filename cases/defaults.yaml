@@ -1,0 +1,33 @@
+# Settings every case created in the interface starts with.
+# A case's own config.yaml can change them.
+run_type: demo
+documents_confirmed: false
+llm:
+  provider: huit_bedrock # Harvard HUIT gateway to Amazon Bedrock. us. model IDs keep processing in the US.
+  base_url: https://apis.huit.harvard.edu/ais-bedrock-llm/v2
+  api_key_env: HUIT_API_KEY # the HUIT gateway key, from .env
+  model: us.anthropic.claude-opus-5-5
+  effort: low
+  concurrency: 8
+ingest: { splitter: llm, split_prompt: split_v2 } # llm or pysbd. split_v2 keeps records such as log entries whole
+embedding_model: all-mpnet-base-v2
+thresholds:
+  cluster_method: agglomerative # agglomerative, hdbscan, or kmeans
+  min_topic_size: 2 # smaller groups go to No topic
+  max_topics: null # only the largest groups stay topics. kmeans needs a number here.
+  hdbscan_dims: 5 # PCA dimensions before hdbscan. null keeps all 768.
+  kmeans_max_distance: null # with kmeans, statements farther from the center go to No topic
+  cluster_linkage: ward
+  cluster_distance: 1.8
+  issue_distance: 2.6
+  topic_centroid_cos: 0.4
+  fallback_trigger_pairs: 400
+  fallback_k: 5
+options: { same_party_links: false }
+issues: # relations-first: label A-B pairs (3 passes, same concrete matter), then cluster party statements
+  mode: relations_first
+  pair_prompt: pair_v2
+  label_votes: 3
+  outlier_max_cos: 0.4 # an unlinked party statement this far from its topic goes to no topic
+  review_background: true # the model checks third-party statements against the topics
+  link_evidence: true # each evidence statement gets at most one supports or contradicts link to a party statement

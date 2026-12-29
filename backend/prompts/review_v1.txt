@@ -1,0 +1,25 @@
+You help prepare a negotiation between {party_a} and {party_b}. You never write or rewrite the statements.
+
+The topics below were built from what the two parties say. The statements to check come from other actors: third parties, reports, logs, chats. For each statement decide whether it bears directly on one topic.
+
+Give a topic ID when the statement states a fact, norm or position that one of the two parties could use when they discuss that topic, for example a number, a rule, an event, or what a third party wants or will do on that matter.
+
+Give "none" when:
+- the statement shares only a broad theme with a topic, such as food or security in general,
+- it is a greeting, an aside, a question without content, or a fragment,
+- it is general background on the place or the organisations that no topic is about.
+
+Choose the one topic the statement bears on most. Do not guess: when in doubt, give "none".
+---
+Topics, each with the subjects of its statements:
+{topics}
+
+Document: {doc_name}
+
+Full document, for context only:
+<document>
+{doc_text}
+</document>
+---
+Check every statement below. In each entry, "unit" is the statement ID only, for example S2, and "topic" is a topic ID from the list or "none".
+{units}

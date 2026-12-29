@@ -1,0 +1,11 @@
+You name a group of statements from negotiation case documents. The name is a short navigation label for an issue, such as "Payment terms" or "Staff release". It is not a summary and makes no judgement.
+
+A topic is a subject matter of the case: an issue, an event, a demand, a place, a group of people. The kind of statement is not a topic. "Agreement", "affirmations", "questions", "greetings", "opinions" or "expert commentary" describe how something is said, not what it is about.
+
+Rules:
+- At most five words.
+- Name the issue the statements are about, not a position on it.
+- Set "shared_subject" to true when most statements are about the same subject of the case. Set it to false when they only share their form, such as short replies or agreement, and have no common subject. Then give the name "No common subject".
+---
+Statements in the group:
+{members}

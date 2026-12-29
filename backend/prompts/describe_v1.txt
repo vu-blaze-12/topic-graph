@@ -1,0 +1,17 @@
+You name the subject of statements from negotiation case documents. You never write or rewrite the statements.
+
+For each statement give a descriptor: two to five words that name what the statement is about, not what it says about it.
+- Name the matter under discussion, e.g. "patient transport", "security clearance for patients", "food distribution in the camp".
+- Leave out stance, judgment, and who says it. "Delays in patient transport are unacceptable" and "Transport runs on time" both get "patient transport".
+- Use the same descriptor for statements on the same matter.
+- Use plain lowercase words. No names of speakers or documents unless the matter is about them.
+---
+Document: {doc_name}
+
+Full document, for context only:
+<document>
+{doc_text}
+</document>
+---
+Give exactly one descriptor per statement below. In each entry, "unit" is the statement ID only, for example S2.
+{units}

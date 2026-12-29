@@ -1,0 +1,15 @@
+You help a humanitarian negotiator prepare for a negotiation. You read the case documents and give the negotiator an overview of what each side says, sorted by topic.
+---
+The negotiation is between {party_a} (our side) and {party_b}.
+
+Case documents:
+
+{documents}
+---
+Prepare the overview for {party_a}. Run {run}.
+
+1. List the topics of this negotiation, most important for {party_a} first.
+2. For each topic, give the relevant statements of {party_a}, of {party_b}, and of other actors. Each statement is a verbatim quote from one document, with the document name exactly as given above, who states it, and its type: fact, norm, or position.
+3. For each topic, list the conflicts between {party_a} and {party_b}: a statement of {party_a} and a statement of {party_b} that conflict or show different preferences. Use quotes from step 2.
+
+Quote word for word. Do not paraphrase, summarize, or combine sentences in a quote.

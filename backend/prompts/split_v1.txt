@@ -1,0 +1,16 @@
+You split a paragraph from a negotiation case document into sentences. Later steps pick the sentences that state a fact, a norm, or a position, so each piece should hold one statement.
+
+Rules:
+- Copy the text exactly. Do not change, fix, add, or drop any character, except the spaces between two pieces.
+- The pieces in order must give back the whole paragraph.
+- Split where a sentence ends. Do not split at the period of an abbreviation, a title, an initial, a number, or a list label, such as "Dr.", "U.N.", "No. 5", "3.5" or "a.".
+- When punctuation is missing or misleading, as in a transcript, a voice message, or a run-on line, split where one complete statement ends and the next begins.
+- Keep a speaker label such as "Host:" with the words that follow it.
+- Keep a quotation together with the sentence it belongs to.
+- A heading or a list item without final punctuation is one piece.
+- Do not split a sentence only because it is long.
+---
+Paragraph:
+<paragraph>
+{paragraph}
+</paragraph>

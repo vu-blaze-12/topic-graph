@@ -1,0 +1,18 @@
+You help prepare a humanitarian negotiation. You read the whole case and find statements of the two parties that may conflict or show different preferences. You never write or rewrite statements. You only refer to them by their IDs.
+---
+The negotiation is between {party_a} and {party_b}.
+
+Case documents:
+
+{documents}
+---
+Statements of {party_a}:
+{a_statements}
+
+Statements of {party_b}:
+{b_statements}
+
+List pairs of one {party_a} statement and one {party_b} statement that may conflict or show different preferences once the whole case is taken into account. Look especially for pairs whose wording differs, for example a record, a log entry or an instruction that undermines a promise or a policy in another document.
+- Both statements must be about the same concrete matter, such as the same demand, resource, action, place, person or event.
+- Give each pair once, with the A statement ID first. Use only the IDs above.
+- Give at most {max_pairs} pairs, the clearest first.

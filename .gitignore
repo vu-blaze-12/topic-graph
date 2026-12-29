@@ -1,0 +1,16 @@
+runs/*
+backend/.venv/
+frontend/node_modules/
+frontend/dist/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.env
+.env.*
+*.tmp
+.DS_Store
+
+runs/*/embeddings_*.npy
+
+cases/*
+!cases/defaults.yaml
